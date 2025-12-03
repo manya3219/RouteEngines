@@ -1,0 +1,16 @@
+{
+  "/favicon.ico/route": "/favicon.ico",
+  "/icon0.svg/route": "/icon0.svg",
+  "/manifest.json/route": "/manifest.json",
+  "/icon1.png/route": "/icon1.png",
+  "/apple-icon.png/route": "/apple-icon.png",
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/about/page": "/about",
+  "/features/page": "/features",
+  "/how-it-works/page": "/how-it-works",
+  "/solutions/page": "/solutions",
+  "/page": "/",
+  "/contact/page": "/contact",
+  "/resources/page": "/resources"
+}

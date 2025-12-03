@@ -1,0 +1,106 @@
+{
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 1966,
+    "files": [
+      "static/chunks/966.1775eb621d8d3e09.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 3899,
+    "files": [
+      "static/chunks/899.1813981119fa1f8a.js"
+    ]
+  },
+  "components\\common\\ContentBlock.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "components\\common\\FeatureCard.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "components\\common\\Front.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "components\\common\\SolutionFeature.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "components\\common\\StatsList.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "components\\common\\TestimonialCard.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": []
+  },
+  "components\\layout\\Header.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\AboutPage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\ContactPage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\FeaturePage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\HomePage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": []
+  },
+  "sections\\ResourcePage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\SolutionPage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  },
+  "sections\\WorkPage.js -> @/components/animation/AnimateViewAppear": {
+    "id": 9700,
+    "files": [
+      "static/chunks/93-64dc3f2a239176d2.js",
+      "static/chunks/700.c836799bfd649472.js"
+    ]
+  }
+}
